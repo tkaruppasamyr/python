@@ -1,0 +1,31 @@
+Format: 1.8
+Date: Sun, 10 May 2026 03:19:21 +0000
+Source: myscan
+Binary: myscan myscan-doc
+Built-For-Profiles: derivative.ubuntu noudeb
+Architecture: all
+Version: 1.0.0-1ubuntu1
+Distribution: resolute
+Urgency: medium
+Maintainer: karuppasamy <support@zybricninja.in>
+Changed-By: zybricadmin <karuppasamy@zybricadmin.com>
+Description:
+ myscan     - One-line synopsis — keep it short
+ myscan-doc - Documentation for mypkg
+Changes:
+ myscan (1.0.0-1ubuntu1) resolute; urgency=medium
+ .
+   * Initial Debian packaging
+   * Add --verbose flag to CLI
+Checksums-Sha1:
+ aa4022c32b1c25735d8b7e9c3590e2c4bd64258d 1582 myscan-doc_1.0.0-1ubuntu1_all.deb
+ 451ef61fcac97a2b48043df779d21733d96f0277 1686 myscan_1.0.0-1ubuntu1_all.deb
+ 23376f83054a8d496e88626709060b3603ef5a20 6619 myscan_1.0.0-1ubuntu1_amd64.buildinfo
+Checksums-Sha256:
+ 5b28ebff6e78bf532b4494b5a47ee2303c03790bd1b98eb578006786ad07f254 1582 myscan-doc_1.0.0-1ubuntu1_all.deb
+ c7d0e6c2b0f0652abb8fa6e9d087c8f6daa2368532dc3b15e2b10a1fd8d39164 1686 myscan_1.0.0-1ubuntu1_all.deb
+ b386b1eff5cd07a881f6cdbb4f6f0cc00e628f17eeff2c9c6a1f212e68273af2 6619 myscan_1.0.0-1ubuntu1_amd64.buildinfo
+Files:
+ 3ce5b6a5940a54f0a0ed28b73fabb2d8 1582 doc optional myscan-doc_1.0.0-1ubuntu1_all.deb
+ c2d33a1ed6f9d676107a3dd8df5c3175 1686 utils optional myscan_1.0.0-1ubuntu1_all.deb
+ aa66a3f7c15120e5593ed2657dd6f1ea 6619 utils optional myscan_1.0.0-1ubuntu1_amd64.buildinfo

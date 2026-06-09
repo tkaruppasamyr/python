@@ -1,0 +1,22 @@
+Source: myscan
+Section: utils
+Priority: optional
+Maintainer: karuppasamy <support@zybricninja.in>
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-python,
+ python3-all,
+ python3-setuptools,
+ python3-build,
+ python3-click (>= 8.0)
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: myscan
+Architecture: all
+Depends:
+ ${python3:Depends},
+ ${misc:Depends},
+ python3-click (>= 8.0)
+Description: Industrial CLI tool example
+ myscan is a command-line tool for scanning and processing targets.

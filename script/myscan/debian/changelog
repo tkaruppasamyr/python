@@ -1,0 +1,6 @@
+myscan (1.0.0-1ubuntu1) resolute; urgency=medium
+
+  * Initial Debian packaging
+  * Add --verbose flag to CLI
+
+ -- zybricadmin <karuppasamy@zybricadmin.com>  Sun, 10 May 2026 03:19:21 +0000

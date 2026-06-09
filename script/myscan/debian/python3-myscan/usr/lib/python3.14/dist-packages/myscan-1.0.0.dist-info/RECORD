@@ -1,0 +1,9 @@
+../scripts/myscan,sha256=y8BdTbuGdxs7ycej2zI5ZcGntt47TYT_zYKslVwItO4,209
+myscan/__init__.py,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+myscan/cli.py,sha256=77wQIkiUmgBwwk-uY7cP6aDFsrsrf_K9AbwFg8qlWFM,1056
+myscan/core.py,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+myscan-1.0.0.dist-info/METADATA,sha256=7KmU1FftJNc3HvLYt5pu5n5eeCAcn6TgqndK8l3ANds,137
+myscan-1.0.0.dist-info/WHEEL,sha256=lTU6B6eIfYoiQJTZNc-fyaR6BpL6ehTzU3xGYxn2n8k,91
+myscan-1.0.0.dist-info/entry_points.txt,sha256=3jBmnvyAfzRuCqWMvs92fDypPWYmqFBEahZvxycXgHw,43
+myscan-1.0.0.dist-info/top_level.txt,sha256=k7XLzuw9WhqwmD7rskQD6l_oCfkfMOj493VBq7var6I,7
+myscan-1.0.0.dist-info/RECORD,,

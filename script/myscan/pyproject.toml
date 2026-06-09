@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "myscan"
+version = "1.0.0"
+description = "Industrial CLI tool example"
+requires-python = ">=3.10"
+dependencies = ["click>=8.0"]
+
+[project.scripts]
+myscan = "myscan.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["myscan*"]

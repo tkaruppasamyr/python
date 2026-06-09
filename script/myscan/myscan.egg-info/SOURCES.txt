@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+myscan/__init__.py
+myscan/cli.py
+myscan/core.py
+myscan.egg-info/PKG-INFO
+myscan.egg-info/SOURCES.txt
+myscan.egg-info/dependency_links.txt
+myscan.egg-info/entry_points.txt
+myscan.egg-info/requires.txt
+myscan.egg-info/top_level.txt
