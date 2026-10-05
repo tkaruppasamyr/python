@@ -1,4 +1,4 @@
-from spark_session import SparkManager
+from utile.spark_session import SparkManager
 
 spark_manager = SparkManager(app_name="TestApp")
 spark = spark_manager.start()
@@ -26,5 +26,11 @@ bonus = df.withColumn("bonus",df.salary * 0.1)
 bonus.show()
 
 df.drop("bonus").show()
+
+# print(spark.sparkContext.getConf().get("spark.hadoop.fs.s3a.endpoint"))
+# print(spark.sparkContext.getConf().get("spark.hadoop.fs.s3a.access.key"))
+# print("Spark:", spark.version)
+# print("Spark Master:", spark.sparkContext.master)
+# print("Hadoop:", spark.sparkContext._jvm.org.apache.hadoop.util.VersionInfo.getVersion())
 
 spark_manager.stop()
